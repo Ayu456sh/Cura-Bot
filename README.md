@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/c9bdf878-ece2-46ed-8e56-c3e7720d0078
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Rishabh23112/CuraBot.git
+git clone https://github.com/Ayu456sh/Cura-Bot.git
 cd CuraBot
 ```
 
